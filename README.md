@@ -2,6 +2,10 @@
 
 Gestión de donaciones, entregas y emergencias. Flask + Postgres.
 
+**Demo en línea:** https://zonacero.onrender.com (plan gratuito de Render: la primera carga puede tardar unos segundos).
+
+![Captura de la aplicación](docs/captura.webp)
+
 ## Desarrollo local
 
 Requiere Python 3.12+ y Docker.
